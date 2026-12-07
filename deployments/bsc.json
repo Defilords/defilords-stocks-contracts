@@ -1,0 +1,38 @@
+{
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "rpc": "https://bsc-dataseed.bnbchain.org",
+  "explorer": "https://bscscan.com",
+  "contracts": {
+    "DefiLordsGiftVault": {
+      "address": "0xe04D3172E30d89945A0e1277c0d2C7736d3D513B",
+      "source": "src/DefiLordsGiftVault.sol",
+      "deployedAt": "2026-12-07",
+      "block": 137987026,
+      "transaction": "0xdbbc27f6c7d39853258c96d6f77a4d2cccf7ac62060b3999f6cf0119c57c96bb",
+      "owner": "0xb71bFBE28E320E8a871Bf2a7b3d990066aBc177D",
+      "relayer": "0x5e333f44B3e89Dfe9C5AeEcc3A93f0340fa57061",
+      "listedTokens": {
+        "AAPLB": "0x431a3BEE82E2ca41e49895CbECE5bB0F76A89b7A",
+        "NVDAB": "0x02Fca66C1D1aFB4E2A7884261eB00F63598a7436",
+        "TSLAB": "0x5b1910eAaD6450E50f816082Aa078C41F10C292f",
+        "MSFTB": "0x80106cb3EAD06659A5ad19DF39D9b4733863B9b0",
+        "AMZNB": "0x1a4b499833A79A09ad7Cf1D42D7DacF71e92eb00",
+        "GOOGLB": "0x3F53De71c126BdaBAe20f9cD64848d317f6C3238",
+        "METAB": "0x7425889FE94F9d693E8daefE88BCCed6AcFEf4c0",
+        "SPYB": "0x7138b48df7D98D7e3cc221BfE7192D0a178182D8",
+        "QQQB": "0x205812CdBed920aFf76C6580abD681a46D11efc7"
+      }
+    },
+    "SpendPolicy": {
+      "address": "0x92d82949680850a4831d3d6e30D9318630603c3F",
+      "source": "src/SpendPolicy.sol",
+      "deployedAt": "2026-11-23",
+      "block": 135255994,
+      "transaction": "0xc711205ff9432748ac6e6a3d3dc76e5648c61b7169008be75e4663458dbacc01",
+      "routers": {
+        "BinanceWeb3Aggregator": "0xB44446b0c8E56988c34f7Ff73Ae904982b5FdDA5"
+      }
+    }
+  }
+}
